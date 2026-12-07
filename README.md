@@ -1,7 +1,7 @@
 # 🚀 Enterprise Loyalty Program — Multi-Tenant SaaS Platform
 
-[![CI/CD Pipeline](https://github.com/ELiSiSi/Loyalty-Program/actions/workflows/ci.yml/badge.svg)](https://github.com/ELiSiSi/Loyalty-Program/actions/workflows/ci.yml)
-[![Docker Image](https://github.com/ELiSiSi/Loyalty-Program/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/ELiSiSi/Loyalty-Program/actions/workflows/docker-publish.yml)
+[![CI/CD Pipeline](https://github.com/ELiSiSi/multi-tenant-loyalty-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/ELiSiSi/multi-tenant-loyalty-platform/actions/workflows/ci.yml)
+[![Docker Image](https://github.com/ELiSiSi/multi-tenant-loyalty-platform/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/ELiSiSi/multi-tenant-loyalty-platform/actions/workflows/docker-publish.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8%2B-blue.svg)](https://www.typescriptlang.org/)
 [![Fastify](https://img.shields.io/badge/Fastify-5.x-black.svg)](https://www.fastify.io/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-7.0-green.svg)](https://www.mongodb.com/)
@@ -31,34 +31,34 @@
 ## ✨ المميزات الرئيسية (Core Features)
 
 1. **أداء فائق مع Fastify & TypeScript**:
-   - سرعة معالجة تصل إلى 4x مقارنة بـ Express مع دعم كامل للـ Asynchronous pipeline ونظام الـ Plugins والـ Hooks.
-   - كتابة الكود بنسبة 100% بنظام TypeScript الصارم (Strict Mode) مع فحص شامل للأنواع.
+ - سرعة معالجة تصل إلى 4x مقارنة بـ Express مع دعم كامل للـ Asynchronous pipeline ونظام الـ Plugins والـ Hooks.
+ - كتابة الكود بنسبة 100% بنظام TypeScript الصارم (Strict Mode) مع فحص شامل للأنواع.
 2. **عزل كامل للبيانات (Multi-Tenant Data Isolation)**:
-   - تحديد المستأجر ديناميكيًا عبر ترويسات `x-tenant-id` أو `x-tenant-slug` أو عبر الـ Subdomain.
-   - منع اختراق البيانات بين الشركات (Cross-Tenant Tampering Prevention).
-   - باقات اشتراك مرنة (`Free`, `Starter`, `Growth`, `Enterprise`) مع حدود وحصص استخدام ديناميكية (Quotas).
+ - تحديد المستأجر ديناميكيًا عبر ترويسات `x-tenant-id` أو `x-tenant-slug` أو عبر الـ Subdomain.
+ - منع اختراق البيانات بين الشركات (Cross-Tenant Tampering Prevention).
+ - باقات اشتراك مرنة (`Free`, `Starter`, `Growth`, `Enterprise`) مع حدود وحصص استخدام ديناميكية (Quotas).
 3. **سجل نقاط مزدوج القيد غير قابل للتغيير (Immutable Double-Entry Ledger)**:
-   - عمليات رصيد ذرية (Atomic `$inc`) تمنع التداخل اللحظي وحالات السباق (Race Conditions).
-   - منع الرصيد السالب تماماً عبر شروط مسبقة ذرية في قاعدة البيانات.
-   - دعم مفاتيح منع التكرار المالية (`x-idempotency-key`) لضمان عدم احتساب أو خصم العملية مرتين.
-   - محرك انتهاء صلاحية النقاط التلقائي (Points Expiry Engine).
+ - عمليات رصيد ذرية (Atomic `$inc`) تمنع التداخل اللحظي وحالات السباق (Race Conditions).
+ - منع الرصيد السالب تماماً عبر شروط مسبقة ذرية في قاعدة البيانات.
+ - دعم مفاتيح منع التكرار المالية (`x-idempotency-key`) لضمان عدم احتساب أو خصم العملية مرتين.
+ - محرك انتهاء صلاحية النقاط التلقائي (Points Expiry Engine).
 4. **مستويات VIP للأعضاء (Bronze, Silver, Gold, Platinum)**:
-   - ترقية فورية وتلقائية لمستوى العميل فور تجاوزه حد النقاط التاريخية.
-   - مضاعف نقاط ديناميكي (مثل 1.25x للفضي، 1.5x للذهبي، 2.0x للبلاتيني).
+ - ترقية فورية وتلقائية لمستوى العميل فور تجاوزه حد النقاط التاريخية.
+ - مضاعف نقاط ديناميكي (مثل 1.25x للفضي، 1.5x للذهبي، 2.0x للبلاتيني).
 5. **محرك الحملات الترويجية والعروض (Smart Campaign Engine)**:
-   - حملات مضاعفة النقاط (2x Weekend Points) أو نقاط إضافية مقطوعة (Flat Bonus).
-   - استهداف فئات محددة وتحديد ميزانية قصوى للنقاط وتحديد تاريخ بدء وانتهاء.
+ - حملات مضاعفة النقاط (2x Weekend Points) أو نقاط إضافية مقطوعة (Flat Bonus).
+ - استهداف فئات محددة وتحديد ميزانية قصوى للنقاط وتحديد تاريخ بدء وانتهاء.
 6. **نظام القسائم والمكافآت (Coupons & Digital Vouchers)**:
-   - قسائم خصم بنسبة مئوية أو قيمة ثابتة مع قيود الحد الأدنى للطلب والحد الأقصى للخصم.
-   - كتالوج هدايا يستبدل بالنقاط مع إصدار كود قسيمة فريد (Voucher Code) والتحقق منه من قبل الكاشير.
+ - قسائم خصم بنسبة مئوية أو قيمة ثابتة مع قيود الحد الأدنى للطلب والحد الأقصى للخصم.
+ - كتالوج هدايا يستبدل بالنقاط مع إصدار كود قسيمة فريد (Voucher Code) والتحقق منه من قبل الكاشير.
 7. **نظام حجوزات متكامل مع تحرير المقاعد المعلقة (Reservation Hold & Auto-Cancel)**:
-   - تعليق الحجز والمقعد لفترة مؤقتة (Hold Window).
-   - عامل خلفي دوري (Background Cron Worker) يقوم بإلغاء الحجوزات غير المدفوعة وإعادة النقاط المحتجزة فورًا.
+ - تعليق الحجز والمقعد لفترة مؤقتة (Hold Window).
+ - عامل خلفي دوري (Background Cron Worker) يقوم بإلغاء الحجوزات غير المدفوعة وإعادة النقاط المحتجزة فورًا.
 8. **تكاملات خارجية وتنبيهات الويب هوك (HMAC Webhooks)**:
-   - إرسال أحداث فورية وموقعة بشفرة `HMAC-SHA256` لمتاجر التجارة وأنظمة الكاشير (Shopify, WooCommerce, Custom POS).
+ - إرسال أحداث فورية وموقعة بشفرة `HMAC-SHA256` لمتاجر التجارة وأنظمة الكاشير (Shopify, WooCommerce, Custom POS).
 9. **سجل التدقيق المؤسسي والتحليلات (Audit Trail & SaaS Analytics)**:
-   - تسجيل عمليات التعديل الحساسة من قبل المدراء لأغراض الامتثال (SOC2 / ISO).
-   - لوحة قياس مؤشرات الأداء: إجمالي النقاط المصدرة والمستردة، التزامات الرصيد المستحقة، ومعدل الاسترداد.
+ - تسجيل عمليات التعديل الحساسة من قبل المدراء لأغراض الامتثال (SOC2 / ISO).
+ - لوحة قياس مؤشرات الأداء: إجمالي النقاط المصدرة والمستردة، التزامات الرصيد المستحقة، ومعدل الاسترداد.
 
 ---
 
@@ -100,9 +100,9 @@ src/
 تعتمد المنصة على نمط **Shared-Database / Logical-Isolation**:
 - كل سجل بيانات في النظام يحتوي على مرجع `tenantId`.
 - يقوم الـ `tenantContext` Middleware بقراءة المستأجر من:
-  1. ترويسة `x-tenant-id` (المعرف الفريد)
-  2. ترويسة `x-tenant-slug` (مثل `noon` أو `rehletna`)
-  3. أو من بيانات المستخدم المسجل دخوله في النظام.
+ 1. ترويسة `x-tenant-id` (المعرف الفريد)
+ 2. ترويسة `x-tenant-slug` (مثل `noon` أو `rehletna`)
+ 3. أو من بيانات المستخدم المسجل دخوله في النظام.
 - يتم تطبيق فلترة إجبارية على كل استعلامات قاعدة البيانات، ويمنع أي مستخدم من الوصول إلى بيانات شركة أخرى بقرار فوري `403 Forbidden`.
 
 ---
@@ -112,7 +112,7 @@ src/
 في الأنظمة البسيطة يحدث خلل عندما يتم تعديل رصيد العميل مباشرة `user.points += 50`، مما يسبب حالات سباق (Race Conditions) أو خسارة لتسجيل العمليات.
 في هذا النظام:
 - كل نقطة تدخل أو تخرج يتم تسجيلها في **`PointsLedger`** غير قابل للتعديل يحتوي على:
-  `{ tenantId, userId, type, amount, balanceAfter, referenceType, referenceId, idempotencyKey, expiresAt }`.
+ `{ tenantId, userId, type, amount, balanceAfter, referenceType, referenceId, idempotencyKey, expiresAt }`.
 - عمليات الخصم تتم بشرط ذري:
   ```typescript
   UserModel.findOneAndUpdate(
@@ -120,7 +120,7 @@ src/
     { $inc: { availablePoints: -amount, totalPoints: -amount } }
   );
   ```
-  إذا كان الرصيد غير كافٍ، يفشل الاستعلام تلقائياً ولا يمكن أبداً أن يصبح الرصيد سالباً تحت أي ظرف من ظروف الضغط المتزامن!
+ إذا كان الرصيد غير كافٍ، يفشل الاستعلام تلقائياً ولا يمكن أبداً أن يصبح الرصيد سالباً تحت أي ظرف من ظروف الضغط المتزامن!
 - ترويسة `x-idempotency-key` تحمي نقاط البيع والعمليات الشبكية من التكرار المزدوج.
 
 ---
@@ -198,10 +198,10 @@ npm run test:watch
 تم تجهيز بيئة تشغيل إنتاجية كاملة:
 - **Dockerfile**: مبني بنمط Multi-stage خفيف الوزن يعتمد على `node:22-alpine` مع مستخدم غير جذري آمن (`nodejs`).
 - **docker-compose.yml**: يطلق حزمة متكاملة تضم:
-  1. تطبيق الـ API (`api`)
-  2. قاعدة بيانات MongoDB مع مجموعة نسخ متماثلة (`replicaSet=rs0`) لدعم المعاملات الذرية
-  3. خادم Redis للكاش وتوزيع معدل الطلبات
-  4. لوحة تحكم Mongo Express على المنفذ `8081`
+ 1. تطبيق الـ API (`api`)
+ 2. قاعدة بيانات MongoDB مع مجموعة نسخ متماثلة (`replicaSet=rs0`) لدعم المعاملات الذرية
+ 3. خادم Redis للكاش وتوزيع معدل الطلبات
+ 4. لوحة تحكم Mongo Express على المنفذ `8081`
 
 للتشغيل المباشر:
 ```bash
@@ -218,13 +218,13 @@ docker compose ps
 
 يحتوي مجلد `.github/workflows/` على ملفين احترافيين:
 1. **`ci.yml`**:
-   - يعمل تلقائياً عند أي `push` أو `pull_request`.
-   - يقوم بتشغيل مصفوفة اختبار على Node 22 و Node 24.
-   - يطلق خدمات MongoDB و Redis داخل الحاوية.
-   - ينفذ فحص الـ TypeScript (`type-check`)، والاختبارات التلقائية (`npm test`)، وبناء الإنتاج (`npm run build`).
+ - يعمل تلقائياً عند أي `push` أو `pull_request`.
+ - يقوم بتشغيل مصفوفة اختبار على Node 22 و Node 24.
+ - يطلق خدمات MongoDB و Redis داخل الحاوية.
+ - ينفذ فحص الـ TypeScript (`type-check`)، والاختبارات التلقائية (`npm test`)، وبناء الإنتاج (`npm run build`).
 2. **`docker-publish.yml`**:
-   - يبني حاوية الإنتاج المتعددة المنصات ويرفعها إلى سجل حاويات جيت هب (`ghcr.io`).
-   - يفحص الصورة ضد الثغرات الأمنية باستخدام ماسح **Trivy**.
+ - يبني حاوية الإنتاج المتعددة المنصات ويرفعها إلى سجل حاويات جيت هب (`ghcr.io`).
+ - يفحص الصورة ضد الثغرات الأمنية باستخدام ماسح **Trivy**.
 
 ---
 
@@ -243,12 +243,12 @@ docker compose ps
 بعد تشغيل `npm run seed`:
 
 - **السوبر أدمن (Super Admin)**:
-  - البريد: `superadmin@loyaltyplatform.io`
-  - كلمة المرور: `SuperAdmin123!`
+ - البريد: `superadmin@loyaltyplatform.io`
+ - كلمة المرور: `SuperAdmin123!`
 - **مدير شركة نون (Tenant Admin - Noon)**:
-  - البريد: `admin@noon.com`
-  - كلمة المرور: `NoonAdmin123!`
-  - الترويسة: `x-tenant-slug: noon`
+ - البريد: `admin@noon.com`
+ - كلمة المرور: `NoonAdmin123!`
+ - الترويسة: `x-tenant-slug: noon`
 - **عضو VIP ذهبي (Gold VIP Member)**:
-  - البريد: `sultan@gold.com`
-  - كلمة المرور: `Password123!`
+ - البريد: `sultan@gold.com`
+ - كلمة المرور: `Password123!`
